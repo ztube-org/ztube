@@ -5,7 +5,7 @@ These images show the real ZTube interface at an iPad landscape viewport
 
 All accounts, titles, viewing activity and settings are fictional. The cover
 illustrations are original SVG artwork defined in the capture script and are
-covered by this repository's MIT license. They are examples, not bundled videos.
+covered by this repository's MITNC-1.0 license. They are examples, not bundled videos.
 
 To regenerate from the current UI:
 

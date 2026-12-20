@@ -1,8 +1,11 @@
 # ZTube
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 A self-hosted video library for families. Admins choose what each Child can watch
 from YouTube or Jellyfin, and set daily viewing budgets and required breaks.
-Built with Vue, Hono, Cloudflare Workers and D1. Licensed under [MIT](LICENSE).
+Built with Vue, Hono, Cloudflare Workers and D1. Licensed under [MITNC-1.0](LICENSE).
 
 ![A Child's library with approved videos, Continue Watching and daily time remaining](docs/screenshots/child-library.png)
 
@@ -264,5 +267,9 @@ Screen mode.
 - [Jellyfin setup and supported formats](docs/jellyfin.md)
 - [Domain glossary](CONTEXT.md) and [architecture decisions](docs/adr/)
 - [Issues](https://github.com/ztube-org/ztube/issues)
+
+## License
+
+This project is licensed under [MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`).
 
 [youtube]: https://developers.google.com/youtube/v3/getting-started
